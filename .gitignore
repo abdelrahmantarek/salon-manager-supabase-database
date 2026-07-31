@@ -13,8 +13,26 @@ volumes/logs/**/*.log
 .env
 .env.*
 !.env.example
+*.env
+*.env.*
 test.http
 docker-compose.override.yml
+
+# Secrets and private credentials
+secrets/
+secret/
+*.secret
+*.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cert
+*service-account*.json
+*firebase*.json
+credentials*.json
+serviceAccountKey.json
 
 # Backups and temporary files
 *.bak

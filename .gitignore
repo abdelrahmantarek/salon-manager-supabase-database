@@ -1,0 +1,30 @@
+# Runtime data
+volumes/db/data/
+volumes/storage/
+volumes/studio/
+volumes/sql-editor/
+
+# Logs
+logs/
+volumes/logs/**/*.log
+*.log
+
+# Local environment and overrides
+.env
+.env.*
+!.env.example
+test.http
+docker-compose.override.yml
+
+# Backups and temporary files
+*.bak
+*.bak.*
+*.backup.*
+*~
+*.tmp
+*.swp
+
+# Local screenshots/assets not required for deployment
+*.jpg
+*.jpeg
+*.png
